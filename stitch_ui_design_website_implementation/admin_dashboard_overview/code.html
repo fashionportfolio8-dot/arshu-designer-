@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARSHU DESIGNER — Atelier Admin Overview</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#A38D76',
+        'champagne': '#EFE0D3',
+        'obsidian': '#1D1B19',
+        'light-primary': '#6C5944',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#86715B',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#675D53',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE0D3',
+        'light-on-secondary-container': '#6D6358',
+        'light-tertiary': '#545C6B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6C7584',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1D1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#DFD9D5',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2EF',
+        'light-surface-container': '#F3EDE9',
+        'light-surface-container-high': '#EDE7E4',
+        'light-surface-container-highest': '#E8E1DE',
+        'light-on-surface': '#1D1B19',
+        'light-surface-variant': '#EDE0D5',
+        'light-on-surface-variant': '#4D453D',
+        'light-outline': '#7F756C',
+        'light-outline-variant': '#D1C4BA',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F6EFEC',
+        'light-inverse-primary': '#DBC2A9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#DBC2A9',
+        'dark-on-primary': '#3D2D1C',
+        'dark-primary-container': '#A38D76',
+        'dark-on-primary-container': '#170B01',
+        'dark-secondary': '#D2C4B8',
+        'dark-on-secondary': '#372F26',
+        'dark-secondary-container': '#51473E',
+        'dark-on-secondary-container': '#C4B6AA',
+        'dark-tertiary': '#BEC7D8',
+        'dark-on-tertiary': '#28313E',
+        'dark-tertiary-container': '#8891A1',
+        'dark-on-tertiary-container': '#050E19',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151311',
+        'dark-on-background': '#E8E1DE',
+        'dark-surface': '#151311',
+        'dark-surface-dim': '#151311',
+        'dark-surface-bright': '#3B3936',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#211F1D',
+        'dark-surface-container-high': '#2C2928',
+        'dark-surface-container-highest': '#373432',
+        'dark-on-surface': '#E8E1DE',
+        'dark-surface-variant': '#4D453D',
+        'dark-on-surface-variant': '#D1C4BA',
+        'dark-outline': '#9A8F85',
+        'dark-outline-variant': '#4D453D',
+        'dark-inverse-surface': '#E8E1DE',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#6E5B46',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '2.2px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '380ms',
+        'surface-exit': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Lato:wght@300;400;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-surface">
+  <div class="relative min-h-[1024px] w-full flex overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Subtle Botanical Backdrop -->
+    <div class="fixed inset-0 z-0 pointer-events-none">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4JxsbM-B4WCbJccbP_GgGPe8O05jUFIZIXWskbb9goytQIocNhYamOGnEMwHydjR3uyjLBwxvDQIYD3Fu8Crl9Q-dOZnCa4WJ1xF_ZYzvtPNA6pk5hxVJ5JWJoWeAPNzjcpuRUHfu3Hbu2mrn7szTifW7lTIiznCi7XnAe73LTCNoSRfQSROSlSxxhCkbMn9eQKepMLYNxl-MmvUDMcT_rdnOIL_ILVF_5jC50tpjU0TXRiA1euWndtmU7MhI" alt class="w-full h-full object-cover object-center opacity-25">
+      <div class="absolute inset-0 bg-light-surface/85"></div>
+    </div>
+
+    <!-- Vertical Sidebar Navigation -->
+    <aside class="relative z-20 w-72 shrink-0 min-h-[1024px] bg-light-surface/80 backdrop-blur-md border-r border-light-outline-variant/60 flex flex-col justify-between p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand Logo -->
+        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="pb-gutter-md border-b border-light-outline-variant/50 flex flex-col items-start">
+          <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-light-on-surface uppercase tracking-widest">Arshu Designer</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase mt-gutter-xs">Atelier Studio</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+          <a href="AdminOverview.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg bg-light-secondary-container/70 text-light-on-surface border border-accent/40">
+            <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Dashboard Overview</span>
+          </a>
+          <a href="../admin-projects/AdminProjects.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">checkroom</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Collection / Projects</span>
+          </a>
+          <a href="#inspiration" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Inspiration</span>
+          </a>
+          <a href="#mood-board" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">dashboard_customize</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Mood Board</span>
+          </a>
+          <a href="#colour-board" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">palette</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Colour Board</span>
+          </a>
+          <a href="#illustration" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">draw</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Illustration</span>
+          </a>
+          <a href="#final-output" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">diamond</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Final Output</span>
+          </a>
+          <a href="#our-story" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">auto_stories</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Our Story</span>
+          </a>
+          <a href="#achievements" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Achievements &amp; Exhibitions</span>
+          </a>
+          <a href="../admin-messages/AdminMessages.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mail</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Contact Messages</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">tune</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Website Settings</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Admin Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Logout -->
+      <div class="pt-gutter-md border-t border-light-outline-variant/50">
+        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">logout</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <!-- Top Header -->
+      <header class="w-full px-gutter-xl py-gutter-lg border-b border-light-outline-variant/50 bg-light-surface/65 backdrop-blur-md flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Welcome back, Arshu</h1>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Sunday, 29 November 2026 · Private Studio</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/60 w-64">
+            <span class="material-symbols-outlined text-body-lg text-light-outline" aria-hidden="true">search</span>
+            <input type="search" placeholder="Search studio..." aria-label="Search studio" class="w-full bg-transparent border-none p-0 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:ring-0">
+          </label>
+
+          <button type="button" aria-label="Notifications" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface/75 text-light-on-surface hover:border-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">notifications</span>
+          </button>
+
+          <div class="relative">
+            <button id="profile-menu-btn" type="button" aria-label="Admin profile menu" class="inline-flex items-center gap-gutter-sm pl-gutter-xs pr-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface/75 hover:border-light-primary transition-colors duration-state-change">
+              <span class="w-7 h-7 rounded-full bg-obsidian text-light-on-primary flex items-center justify-center font-headline text-body-md">A</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface uppercase">Arshu</span>
+              <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="profile-dropdown" class="hidden absolute right-0 mt-gutter-sm w-48 rounded-xl bg-light-surface border border-light-outline-variant shadow-md p-gutter-xs z-30">
+              <a href="#profile" class="block px-gutter-md py-gutter-xs rounded-lg font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Admin Profile</a>
+              <a href="#settings" class="block px-gutter-md py-gutter-xs rounded-lg font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">Website Settings</a>
+              <a href="../home-into-the-wild/HomeIntoTheWild.html" class="block px-gutter-md py-gutter-xs rounded-lg font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low">View Live Website</a>
+              <div class="my-gutter-xs h-px bg-light-outline-variant/50"></div>
+              <a href="../home-into-the-wild/HomeIntoTheWild.html" class="block px-gutter-md py-gutter-xs rounded-lg font-body text-body-sm text-light-error hover:bg-light-error-container/30">Logout</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Content -->
+      <main class="p-gutter-xl flex-1 flex flex-col gap-gutter-xl max-w-7xl w-full mx-auto">
+        <!-- 6 Editorial Statistics (2x3 Grid) -->
+        <section aria-label="Portfolio overview metrics" class="grid grid-cols-2 md:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Total Projects</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Published Projects</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Draft Projects</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">New Contact Messages</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Inspiration Images</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Gallery Items</span>
+            <div class="w-8 h-px bg-accent/60"></div>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0</span>
+          </article>
+        </section>
+
+        <!-- Main 2-Column Editorial Panels -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Recent Projects (Empty State) -->
+          <article class="lg:col-span-7 rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant/50">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Recent Projects</h2>
+              <a href="../admin-projects/AdminProjects.html" class="font-label text-label-sm text-light-primary uppercase hover:underline">
+                <span data-design-text-token="label-sm">Manage All</span>
+              </a>
+            </header>
+
+            <div class="py-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-20 h-24 rounded-lg border border-dashed border-accent/60 bg-light-surface-container-low/70 flex items-center justify-center overflow-hidden p-gutter-xs">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2n2YDFd04WiHLAanke7vy9VGd2MEMVRZT6ptAriMyx_2tp8x6KdGEXhKyJFG3lleqt_WI6BQSzi9thmiUCN79MVgspPbFKuEshHbLo9c7AnfwRsEiR8NH04snmH7LjXdrqWu4MmpnaHaQ4rFl2tvQ3RpclgdqMhbaU3DpxN169E3iez1kNiPfeiGXFVZZTfgpbBeASUg3eawZfrzaaf2kfPO3RTYMoFIep57OSlL1mCtYx5d8etmErbrKy-LxzYDV" alt class="w-full h-full object-cover rounded-sm opacity-60">
+              </div>
+              <div class="max-w-sm flex flex-col gap-gutter-xs">
+                <p data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Your atelier archive awaits</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">No portfolio projects have been added yet. Curate your first couture collection or editorial look.</p>
+              </div>
+              <a href="../admin-projects/AdminProjects.html" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full border border-light-on-surface/70 bg-light-surface/70 text-light-on-surface hover:bg-light-on-surface hover:text-light-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Add Your First Item</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Quick Actions -->
+          <article class="lg:col-span-5 rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="pb-gutter-md border-b border-light-outline-variant/50">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Quick Actions</h2>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <a href="../admin-projects/AdminProjects.html" class="flex items-center justify-between p-gutter-md rounded-lg border border-light-outline-variant/60 bg-light-surface-container-lowest/60 hover:border-accent transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">add_circle</span>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">New Collection Project</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Upload cover, gallery &amp; notes</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#inspiration" class="flex items-center justify-between p-gutter-md rounded-lg border border-light-outline-variant/60 bg-light-surface-container-lowest/60 hover:border-accent transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">add_photo_alternate</span>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Upload Inspiration Image</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Curate visual references</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="../admin-messages/AdminMessages.html" class="flex items-center justify-between p-gutter-md rounded-lg border border-light-outline-variant/60 bg-light-surface-container-lowest/60 hover:border-accent transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">inbox</span>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Open Private Inbox</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Review client &amp; press inquiries</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#settings" class="flex items-center justify-between p-gutter-md rounded-lg border border-light-outline-variant/60 bg-light-surface-container-lowest/60 hover:border-accent transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm text-light-primary" aria-hidden="true">tune</span>
+                  <div>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Update Website Settings</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Hero copy, biography &amp; showreel</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-body-md text-light-outline" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </section>
+
+        <!-- Bottom 2-Column Row: Recent Contact Messages + Recent Website Activity -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant/50">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Recent Contact Messages</h2>
+              <a href="../admin-messages/AdminMessages.html" class="font-label text-label-sm text-light-primary uppercase hover:underline">
+                <span data-design-text-token="label-sm">View Inbox</span>
+              </a>
+            </header>
+            <div class="py-gutter-lg flex flex-col items-center text-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-lg text-accent" aria-hidden="true">mark_email_read</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">No messages yet</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Private inquiries from your Reach / Contact page will appear here.</p>
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant/50">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Recent Website Activity</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Studio Log</span>
+            </header>
+            <div class="py-gutter-lg flex flex-col items-center text-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-lg text-accent" aria-hidden="true">history</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">No recent edits recorded</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Published updates, palette changes, and uploads are logged automatically.</p>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('profile-menu-btn');
+      var menu = document.getElementById('profile-dropdown');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          menu.classList.toggle('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
