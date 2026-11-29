@@ -17,7 +17,7 @@ if (isConfigured) {
    const relation=page==='mood-board'?',mood_board_images(image_url,note)':page==='colour-board'?',colour_swatches(name,hex_value)':'';
    const {data,error}=await supabase.from(table).select('*'+relation).eq('is_published',true).order('sort_order').order('created_at',{ascending:false});
    if(!error&&data&&data.length){
-    const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c]));
+    const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':c==='\"'?'&quot;':'&#39;');
     grid.innerHTML=data.map(item=>{
      const img=item[imageKey]||(item.mood_board_images?.[0]?.image_url);
      const swatches=item.colour_swatches||[];
