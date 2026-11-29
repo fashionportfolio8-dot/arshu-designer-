@@ -1,6 +1,6 @@
 import { supabase, isConfigured } from './admin/supabase.js';
 if (isConfigured) {
- const page = location.pathname.replace(/\/$/, '').split('/').pop() || 'index';
+ const page = (location.pathname.replace(/\/$/, '').split('/').pop() || 'index').replace(/\.html$/, '');
  const cfg = {
   projects:['projects','title','description','cover_image','category'],
   inspiration:['inspiration_items','title','notes','image_url','category'],
