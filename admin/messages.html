@@ -165,7 +165,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Vertical Sidebar Navigation -->
     <aside class="relative z-20 w-72 shrink-0 min-h-[1024px] bg-light-surface/80 backdrop-blur-md border-r border-light-outline-variant/60 flex flex-col justify-between p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
       <div class="flex flex-col gap-gutter-lg">
-        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="pb-gutter-md border-b border-light-outline-variant/50 flex flex-col items-start">
+        <a href="../index.html" class="pb-gutter-md border-b border-light-outline-variant/50 flex flex-col items-start">
           <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-light-on-surface uppercase tracking-widest">Arshu Designer</span>
           <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase mt-gutter-xs">Atelier Studio</span>
         </a>
@@ -175,7 +175,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span class="material-symbols-outlined text-body-lg" aria-hidden="true">dashboard</span>
             <span data-design-text-token="body-sm" class="font-body text-body-sm">Dashboard Overview</span>
           </a>
-          <a href="../admin-projects/AdminProjects.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <a href="./projects.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
             <span class="material-symbols-outlined text-body-lg" aria-hidden="true">checkroom</span>
             <span data-design-text-token="body-sm" class="font-body text-body-sm">Collection / Projects</span>
           </a>
@@ -223,7 +223,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
 
       <div class="pt-gutter-md border-t border-light-outline-variant/50">
-        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+        <a href="../index.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
           <span class="material-symbols-outlined text-body-lg" aria-hidden="true">logout</span>
           <span data-design-text-token="body-sm" class="font-body text-body-sm">Logout</span>
         </a>
@@ -299,4 +299,4 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
 
-<script type="module" src="./auth-guard.js"></script></body></html>
+<script type="module" src="./auth-guard.js"></script><script type="module" src="./cms.js"></script></body></html>
