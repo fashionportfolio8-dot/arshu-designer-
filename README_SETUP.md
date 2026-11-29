@@ -30,7 +30,7 @@ The root-level `.html` files are also retained for compatibility. Clean route fo
 - Final outputs: `/admin/final-output/`
 - Private contact messages: `/admin/contact-messages/`
 - Achievements: `/admin/achievements/`
-- Gallery content workspace: `/admin/content.html`
+- Gallery content workspace: `/admin/content.html`\n- Brand biography, story, contact and showreel settings: `/admin/settings/`
 
 The existing Stitch admin dashboard, projects, messages, and mobile layouts are preserved. Admin routes require a Supabase session whose `app_metadata.role` is `admin`; user-editable `user_metadata` is not used for authorization.
 
