@@ -73,13 +73,17 @@ async function initProjects() {
 }
 async function initMessages(){
   const main=$('main');if(!main)return;
-  const panel=document.createElement('section');panel.className='lg:col-span-12 rounded-xl border border-[#d9d1c5] bg-white/70 p-5';panel.innerHTML='<h2 class="font-serif text-2xl mb-4">Private inquiries</h2><div id="cms-inbox" class="space-y-3"></div>';main.append(panel);
+  let panel=$('#cms-inbox-panel');
+  if(!panel){panel=document.createElement('section');panel.id='cms-inbox-panel';panel.className='lg:col-span-12 rounded-xl border border-[#d9d1c5] bg-white/70 p-5';panel.innerHTML='<h2 class="font-serif text-2xl mb-4">Private inquiries</h2><div id="cms-inbox" class="space-y-3"></div>';main.append(panel);}
   const inbox=$('#cms-inbox',panel);
-  const {data,error}=await supabase.from('contact_messages').select('*').order('created_at',{ascending:false});
-  if(error){inbox.textContent='Unable to load messages.';return;}
-  inbox.innerHTML=data.length?data.map(m=>`<article class="border-b border-stone-200 py-4"><div class="flex flex-wrap justify-between gap-2"><strong>${esc(m.name)}</strong><span class="text-xs text-stone-500">${new Date(m.created_at).toLocaleString()}</span></div><a class="text-sm underline" href="mailto:${esc(m.email)}">${esc(m.email)}</a><p class="font-medium mt-2">${esc(m.subject)}</p><p class="text-sm whitespace-pre-wrap my-2">${esc(m.message)}</p><div class="flex gap-4 text-xs"><button data-read="${m.id}" data-value="${m.is_read}" class="underline">${m.is_read?'Mark unread':'Mark read'}</button><button data-remove="${m.id}" class="underline text-red-800">Delete</button></div></article>`).join(''):'<p class="py-12 text-center text-stone-500">Your private inbox is quiet.</p>';
-  inbox.querySelectorAll('[data-read]').forEach(b=>b.onclick=async()=>{const {error}=await supabase.from('contact_messages').update({is_read:b.dataset.value!=='true'}).eq('id',b.dataset.read);if(!error)initMessages();});
-  inbox.querySelectorAll('[data-remove]').forEach(b=>b.onclick=async()=>{if(confirm('Delete this message?')){const {error}=await supabase.from('contact_messages').delete().eq('id',b.dataset.remove);if(!error)initMessages();}});
+  const load=async()=>{
+    const {data,error}=await supabase.from('contact_messages').select('*').order('created_at',{ascending:false});
+    if(error){inbox.textContent='Unable to load messages.';return;}
+    inbox.innerHTML=data.length?data.map(m=>`<article class="border-b border-stone-200 py-4"><div class="flex flex-wrap justify-between gap-2"><strong>${esc(m.name)}</strong><span class="text-xs text-stone-500">${new Date(m.created_at).toLocaleString()}</span></div><a class="text-sm underline" href="mailto:${esc(m.email)}">${esc(m.email)}</a><p class="font-medium mt-2">${esc(m.subject)}</p><p class="text-sm whitespace-pre-wrap my-2">${esc(m.message)}</p><div class="flex gap-4 text-xs"><button data-read="${m.id}" data-value="${m.is_read}" class="underline">${m.is_read?'Mark unread':'Mark read'}</button><button data-remove="${m.id}" class="underline text-red-800">Delete</button></div></article>`).join(''):'<p class="py-12 text-center text-stone-500">Your private inbox is quiet.</p>';
+    inbox.querySelectorAll('[data-read]').forEach(b=>b.onclick=async()=>{const {error}=await supabase.from('contact_messages').update({is_read:b.dataset.value!=='true'}).eq('id',b.dataset.read);if(error)status(error.message);else load();});
+    inbox.querySelectorAll('[data-remove]').forEach(b=>b.onclick=async()=>{if(confirm('Delete this message?')){const {error}=await supabase.from('contact_messages').delete().eq('id',b.dataset.remove);if(error)status(error.message);else load();}});
+  };
+  await load();
 }
 async function initDashboard(){
   const main=$('main');if(!main)return;
