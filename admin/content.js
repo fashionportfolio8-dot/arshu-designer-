@@ -10,7 +10,10 @@ const tables={
  final_outputs:{label:'Final Outputs',title:'title',desc:'description',image:'image_url',requiredImage:true},
  achievements:{label:'Achievements & Exhibitions',title:'title',desc:'description',category:'kind',image:'image_url',date:'event_date',location:'location'}
 };
-let editing=null;\nconst swatches=$('#swatches');\nfunction updateFields(){if(swatches)swatches.closest('label')?.style.setProperty('display',select.value==='colour_palettes'?'block':'none');}\nupdateFields();
+let editing=null;
+const swatches=$('#swatches');
+function updateFields(){if(swatches)swatches.closest('label')?.style.setProperty('display',select.value==='colour_palettes'?'block':'none');}
+updateFields();
 function say(s){status.textContent=s;}
 async function checkAccess(){
  if(!isConfigured){say('Connect the new Supabase project to activate this manager.');form.querySelector('button[type=submit]').disabled=true;return false;}
