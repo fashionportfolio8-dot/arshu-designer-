@@ -19,7 +19,8 @@ if (isConfigured) {
    if(!error&&data&&data.length){
     const esc=v=>String(v??'').replace(/[&<>\"']/g,c=>c==='&'?'&amp;':c==='<'?'&lt;':c==='>'?'&gt;':c==='\"'?'&quot;':'&#39;');
     grid.innerHTML=data.map(item=>{
-     const img=item[imageKey]||(item.mood_board_images?.[0]?.image_url);\n     const extra=page==='projects'&&item.project_images?.length?'<div class="grid grid-cols-3 gap-2">'+item.project_images.map(g=>'<img loading="lazy" src="'+esc(g.image_url)+'" alt="'+esc(g.alt_text||item[titleKey])+'" class="w-full h-24 object-cover rounded-md" data-lightbox>').join('')+'</div>':'';
+     const img=item[imageKey]||(item.mood_board_images?.[0]?.image_url);
+     const extra=page==='projects'&&item.project_images?.length?'<div class="grid grid-cols-3 gap-2">'+item.project_images.map(g=>'<img loading="lazy" src="'+esc(g.image_url)+'" alt="'+esc(g.alt_text||item[titleKey])+'" class="w-full h-24 object-cover rounded-md" data-lightbox>').join('')+'</div>':'';
      const swatches=item.colour_swatches||[];
      const image=img?'<img loading="lazy" src="'+esc(img)+'" alt="'+esc(item[titleKey])+'" class="w-full max-h-96 object-cover rounded-lg" data-lightbox>':'';
      const tag=tagKey&&item[tagKey]?'<p class="text-xs uppercase tracking-widest text-light-on-surface-variant mt-1">'+esc(item[tagKey])+'</p>':'';
