@@ -25,6 +25,11 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Validate JavaScript modules
+        run: |
+          for file in public-cms.js public-settings.js contact.js admin/*.js; do
+            node --input-type=module --check < "$file"
+          done
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
