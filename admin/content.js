@@ -42,7 +42,7 @@ $('#reset').addEventListener('click',reset);
 form.addEventListener('submit',async e=>{
  e.preventDefault();const f=fields(),t=select.value;$('#save').disabled=true;say('Saving…');
  try{
-  const payload={[f.title]:title.value.trim(),[f.desc]:desc.value.trim(),is_published:published.checked,updated_at:new Date().toISOString()};
+  const payload={[f.title]:title.value.trim(),[f.desc]:desc.value.trim(),is_published:published.checked};
   if(f.category)payload[f.category]=category.value.trim();
   if(f.date)payload[f.date]=date.value||null;
   if(f.location)payload[f.location]=locationField.value.trim();
