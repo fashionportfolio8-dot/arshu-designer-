@@ -41,7 +41,7 @@ The project setup notes record that the new Mumbai Supabase project was not crea
 1. Create the intended new Supabase project in Mumbai (`ap-south-1`) when a project slot is available.
 2. Run `supabase/migrations/202611290001_portfolio_cms.sql` in that project's SQL Editor.
 3. Create the single administrator using email/password, then set that user's `app_metadata` to `{"role":"admin"}` using the Supabase dashboard/admin API.
-4. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` for the site's Supabase client in `admin/supabase.js`. Use only the publishable/anon key in browser code. Never commit a service-role or secret key.
+4. Edit `admin/config.js` with the new project's URL and publishable/anon key. This is a static GitHub Pages site, so its browser configuration is stored in that file. Use only the publishable/anon key in browser code. Never commit a service-role or secret key.
 5. Configure the Auth Site URL and redirect URLs for `https://fashionportfolio8-dot.github.io`.
 6. Verify the database migration, admin sign-in, storage uploads, and public contact submission before opening the CMS to use.
 
