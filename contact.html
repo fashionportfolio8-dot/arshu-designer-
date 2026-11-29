@@ -219,22 +219,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
                 <label class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Your Name</span>
-                  <input type="text" required placeholder="Aria Kapoor" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+                  <input name="name" type="text" maxlength="100" required placeholder="Your name" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
                 </label>
                 <label class="flex flex-col gap-gutter-xs">
                   <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Your Email</span>
-                  <input type="email" required placeholder="aria@studio.com" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+                  <input name="email" type="email" maxlength="254" required placeholder="you@example.com" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
                 </label>
               </div>
 
               <label class="flex flex-col gap-gutter-xs">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Subject</span>
-                <input type="text" required placeholder="Bespoke Couture Commission" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+                <input name="subject" type="text" maxlength="160" required placeholder="Your enquiry" class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
               </label>
 
               <label class="flex flex-col gap-gutter-xs">
                 <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Your Message</span>
-                <textarea rows="4" required placeholder="Tell us about your vision, timeline, or collaboration..." class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0"></textarea>
+                <textarea name="message" rows="4" maxlength="5000" required placeholder="Tell us about your vision, timeline, or collaboration..." class="rounded-lg bg-light-surface-container-lowest/80 border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0"></textarea>
               </label>
 
               <div class="flex items-center justify-between pt-gutter-sm">
@@ -299,4 +299,4 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
-</body></html>
+<script type="module" src="contact.js"></script></body></html>
