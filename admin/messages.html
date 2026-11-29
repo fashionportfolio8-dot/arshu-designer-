@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARSHU DESIGNER — Private Contact Messages</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#A38D76',
+        'champagne': '#EFE0D3',
+        'obsidian': '#1D1B19',
+        'light-primary': '#6C5944',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#86715B',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#675D53',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE0D3',
+        'light-on-secondary-container': '#6D6358',
+        'light-tertiary': '#545C6B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6C7584',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1D1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#DFD9D5',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2EF',
+        'light-surface-container': '#F3EDE9',
+        'light-surface-container-high': '#EDE7E4',
+        'light-surface-container-highest': '#E8E1DE',
+        'light-on-surface': '#1D1B19',
+        'light-surface-variant': '#EDE0D5',
+        'light-on-surface-variant': '#4D453D',
+        'light-outline': '#7F756C',
+        'light-outline-variant': '#D1C4BA',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F6EFEC',
+        'light-inverse-primary': '#DBC2A9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#DBC2A9',
+        'dark-on-primary': '#3D2D1C',
+        'dark-primary-container': '#A38D76',
+        'dark-on-primary-container': '#170B01',
+        'dark-secondary': '#D2C4B8',
+        'dark-on-secondary': '#372F26',
+        'dark-secondary-container': '#51473E',
+        'dark-on-secondary-container': '#C4B6AA',
+        'dark-tertiary': '#BEC7D8',
+        'dark-on-tertiary': '#28313E',
+        'dark-tertiary-container': '#8891A1',
+        'dark-on-tertiary-container': '#050E19',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151311',
+        'dark-on-background': '#E8E1DE',
+        'dark-surface': '#151311',
+        'dark-surface-dim': '#151311',
+        'dark-surface-bright': '#3B3936',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#211F1D',
+        'dark-surface-container-high': '#2C2928',
+        'dark-surface-container-highest': '#373432',
+        'dark-on-surface': '#E8E1DE',
+        'dark-surface-variant': '#4D453D',
+        'dark-on-surface-variant': '#D1C4BA',
+        'dark-outline': '#9A8F85',
+        'dark-outline-variant': '#4D453D',
+        'dark-inverse-surface': '#E8E1DE',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#6E5B46',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '2.2px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '380ms',
+        'surface-exit': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Lato:wght@300;400;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-surface">
+  <div class="relative min-h-[1024px] w-full flex overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Subtle Botanical Backdrop -->
+    <div class="fixed inset-0 z-0 pointer-events-none">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4JxsbM-B4WCbJccbP_GgGPe8O05jUFIZIXWskbb9goytQIocNhYamOGnEMwHydjR3uyjLBwxvDQIYD3Fu8Crl9Q-dOZnCa4WJ1xF_ZYzvtPNA6pk5hxVJ5JWJoWeAPNzjcpuRUHfu3Hbu2mrn7szTifW7lTIiznCi7XnAe73LTCNoSRfQSROSlSxxhCkbMn9eQKepMLYNxl-MmvUDMcT_rdnOIL_ILVF_5jC50tpjU0TXRiA1euWndtmU7MhI" alt class="w-full h-full object-cover object-center opacity-25">
+      <div class="absolute inset-0 bg-light-surface/85"></div>
+    </div>
+
+    <!-- Vertical Sidebar Navigation -->
+    <aside class="relative z-20 w-72 shrink-0 min-h-[1024px] bg-light-surface/80 backdrop-blur-md border-r border-light-outline-variant/60 flex flex-col justify-between p-gutter-lg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="pb-gutter-md border-b border-light-outline-variant/50 flex flex-col items-start">
+          <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-light-on-surface uppercase tracking-widest">Arshu Designer</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase mt-gutter-xs">Atelier Studio</span>
+        </a>
+
+        <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../admin-overview/AdminOverview.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Dashboard Overview</span>
+          </a>
+          <a href="../admin-projects/AdminProjects.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">checkroom</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Collection / Projects</span>
+          </a>
+          <a href="#inspiration" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Inspiration</span>
+          </a>
+          <a href="#mood-board" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">dashboard_customize</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Mood Board</span>
+          </a>
+          <a href="#colour-board" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">palette</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Colour Board</span>
+          </a>
+          <a href="#illustration" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">draw</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Illustration</span>
+          </a>
+          <a href="#final-output" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">diamond</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Final Output</span>
+          </a>
+          <a href="#our-story" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">auto_stories</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Our Story</span>
+          </a>
+          <a href="#achievements" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Achievements &amp; Exhibitions</span>
+          </a>
+          <a href="AdminMessages.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg bg-light-secondary-container/70 text-light-on-surface border border-accent/40">
+            <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true">mail</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Contact Messages</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">tune</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Website Settings</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Admin Profile</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant/50">
+        <a href="../home-into-the-wild/HomeIntoTheWild.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">logout</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Private Inbox -->
+    <div class="relative z-10 flex-1 flex flex-col min-w-0">
+      <header class="w-full px-gutter-xl py-gutter-lg border-b border-light-outline-variant/50 bg-light-surface/65 backdrop-blur-md flex items-center justify-between gap-gutter-lg">
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Contact Messages</h1>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Private Atelier Inbox · Visible only to Arshu</p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-accent/50 bg-light-surface/75">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface uppercase">Private</span>
+          </span>
+        </div>
+      </header>
+
+      <main class="p-gutter-xl flex-1 grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg max-w-7xl w-full mx-auto">
+        <!-- Message List Pane -->
+        <section class="lg:col-span-5 rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant/50">
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-obsidian text-light-on-primary">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">All</span>
+              </button>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant text-light-on-surface-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Unread</span>
+              </button>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">0 items</span>
+          </div>
+
+          <div class="flex-1 flex flex-col items-center justify-center text-center py-gutter-xl gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-accent" aria-hidden="true">inbox</span>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Inbox is quiet</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-xs text-balance">
+              Client commissions and press inquiries from your contact page will appear here.
+            </p>
+          </div>
+        </section>
+
+        <!-- Message Detail Pane -->
+        <section class="lg:col-span-7 rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-outline-variant/60 p-gutter-lg flex flex-col justify-between">
+          <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant/50">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Message Details</span>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" disabled class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container/60 text-light-on-surface-variant cursor-not-allowed">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Mark as Read</span>
+              </button>
+              <button type="button" disabled class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container/60 text-light-on-surface-variant cursor-not-allowed">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Delete</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="flex-1 flex flex-col items-center justify-center text-center py-gutter-xl gap-gutter-sm">
+            <div class="w-16 h-16 rounded-full border border-dashed border-accent/60 flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">mail</span>
+            </div>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Select a message to read</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-balance">
+              Sender name, email, subject, received date, and full inquiry text appear in this private reading pane.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+<script type="module" src="./auth-guard.js"></script></body></html>
