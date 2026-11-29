@@ -1,6 +1,6 @@
 import {supabase,isConfigured} from './supabase.js';
 const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const select=$('#collection'),form=$('#entry-form'),list=$('#items'),status=$('#status'),title=$('#title'),desc=$('#description'),category=$('#category'),date=$('#date'),locationField=$('#location'),image=$('#image'),published=$('#published');
+const select=$('#collection'),form=$('#entry-form'),list=$('#items'),status=$('#status'),title=$('#title'),desc=$('#description'),category=$('#category'),date=$('#date'),locationField=$('#location'),image=$('#image'),published=$('#published');\nconst requestedType=new URLSearchParams(location.search).get('type');if(requestedType&&[...select.options].some(o=>o.value===requestedType))select.value=requestedType;
 const tables={
  inspiration_items:{label:'Inspiration',title:'title',desc:'notes',category:'category',image:'image_url',requiredImage:true},
  mood_boards:{label:'Mood Boards',title:'title',desc:'description'},
