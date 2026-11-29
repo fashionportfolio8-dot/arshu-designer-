@@ -1,28 +1,56 @@
-# ARSHU DESIGNER — setup notes
+# ARSHU DESIGNER — website setup
 
-The public HTML pages are the supplied Stitch implementation. The original source files remain under `stitch_ui_design_website_implementation/`. The root-level pages are published copies; the four admin screens are copied from the supplied admin Stitch HTML.
+This repository contains the original Stitch HTML implementation and a static GitHub Pages build. The supplied design files remain preserved in `stitch_ui_design_website_implementation/`.
 
-## Current deployment
-- GitHub Pages workflow: `.github/workflows/pages.yml`
-- Public routes: `/index.html`, `/about.html`, `/inspiration.html`, `/mood-board.html`, `/colour-board.html`, `/illustration.html`, `/final-output.html`, `/projects.html`, `/our-story.html`, `/contact.html`, `/achievements.html`
-- Admin UI files: `/admin/dashboard.html`, `/admin/mobile.html`, `/admin/projects.html`, `/admin/messages.html`
+## Public website
 
-## Supabase setup (pending new Mumbai project)
-The owner previously selected a new free Supabase project in Mumbai (`ap-south-1`). Creation was blocked by the two-active-project limit. Do not connect this site to the unrelated existing projects without the owner's explicit approval.
+- Home: `/`
+- About: `/about/`
+- Inspiration: `/inspiration/`
+- Mood Board: `/mood-board/`
+- Colour Board: `/colour-board/`
+- Illustration: `/illustration/`
+- Final Output: `/final-output/`
+- Projects / Collection: `/projects/`
+- Our Story: `/story/`
+- Contact: `/contact/`
+- Achievements & Exhibitions: `/achievements/`
 
-1. Create the new Supabase project in Mumbai when a free project slot is available.
+The root-level `.html` files are also retained for compatibility. Clean route folders use the same Stitch page layouts.
+
+## Admin
+
+- Sign in: `/admin/`
+- Dashboard: `/admin/dashboard/`
+- Projects: `/admin/projects/`
+- Inspiration: `/admin/inspiration/`
+- Mood boards: `/admin/mood-board/`
+- Colour palettes: `/admin/colour-board/`
+- Illustrations: `/admin/illustration/`
+- Final outputs: `/admin/final-output/`
+- Private contact messages: `/admin/contact-messages/`
+- Achievements: `/admin/achievements/`
+- Gallery content workspace: `/admin/content.html`
+
+The existing Stitch admin dashboard, projects, messages, and mobile layouts are preserved. Admin routes require a Supabase session whose `app_metadata.role` is `admin`; user-editable `user_metadata` is not used for authorization.
+
+## Supabase setup — still required
+
+The project setup notes record that the new Mumbai Supabase project was not created because the free-project limit had been reached. This repository has **not** been connected to an unrelated existing Supabase project.
+
+1. Create the intended new Supabase project in Mumbai (`ap-south-1`) when a project slot is available.
 2. Run `supabase/migrations/202611290001_portfolio_cms.sql` in that project's SQL Editor.
-3. In Authentication, create exactly one administrator using email/password. Then set that user's **app_metadata** to `{"role":"admin"}` using the Supabase dashboard/admin API. Never use user-editable user_metadata for authorization.
-4. Replace `YOUR_SUPABASE_URL` and `YOUR_SUPABASE_PUBLISHABLE_KEY` in `admin/supabase.js` with the project's URL and publishable key. The publishable key is intended for browser use; never put a service-role/secret key in this repository.
-5. Add the same values to the public site's client config when connecting gallery/contact forms.
-6. Configure the Auth Site URL and redirect URLs for the GitHub Pages domain.
+3. Create the single administrator using email/password, then set that user's `app_metadata` to `{"role":"admin"}` using the Supabase dashboard/admin API.
+4. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` for the site's Supabase client in `admin/supabase.js`. Use only the publishable/anon key in browser code. Never commit a service-role or secret key.
+5. Configure the Auth Site URL and redirect URLs for `https://fashionportfolio8-dot.github.io`.
+6. Verify the database migration, admin sign-in, storage uploads, and public contact submission before opening the CMS to use.
 
-## Security
-- Admin pages require a valid Supabase session and `app_metadata.role = admin`.
-- RLS restricts portfolio writes and private messages to that admin.
-- Public visitors can read published content and submit contact messages only.
-- Portfolio images are public; writes are admin-only.
-- No real admin user, password, project URL, or key is stored in Git.
+Until this is completed, admin sign-in, uploads, CMS writes, published gallery loading, and contact message storage remain disabled. This is intentional: no credentials or unrelated database project have been assumed.
 
-## Important
-The Supabase project is not yet connected, so sign-in, CMS writes, uploads, and message storage remain disabled until the new project exists and is configured. Do not publish fabricated portfolio content.
+## Content integrity
+
+No portfolio projects, awards, exhibitions, credentials, or personal contact details are prefilled. Demo content in gallery areas has been replaced with editorial empty states. The brand color palette is retained from the supplied design system. Publish only work and personal details supplied by the owner.
+
+## Deployment
+
+GitHub Pages is configured through `.github/workflows/pages.yml`. Each push to `main` triggers the static deployment workflow. Check the repository's **Actions** tab for the deployment result and **Settings → Pages** for the published URL.
