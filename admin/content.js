@@ -9,7 +9,7 @@ const tables={
  final_outputs:{label:'Final Outputs',title:'title',desc:'description',image:'image_url',requiredImage:true},
  achievements:{label:'Achievements & Exhibitions',title:'title',desc:'description',category:'kind',image:'image_url',date:'event_date',location:'location'}
 };
-let editing=null;
+let editing=null;\nconst swatches=$('#swatches');\nfunction updateFields(){if(swatches)swatches.closest('label')?.style.setProperty('display',select.value==='colour_palettes'?'block':'none');}\nupdateFields();
 function say(s){status.textContent=s;}
 async function checkAccess(){
  if(!isConfigured){say('Connect the new Supabase project to activate this manager.');form.querySelector('button[type=submit]').disabled=true;return false;}
@@ -36,8 +36,8 @@ async function refresh(){
  list.querySelectorAll('[data-delete]').forEach(b=>b.onclick=async()=>{if(!confirm('Delete this item permanently?'))return;const {error}=await supabase.from(t).delete().eq('id',b.dataset.delete);say(error?.message||'Item deleted.');if(!error)refresh();});
 }
 function edit(row){editing=row.id;const f=fields();$('#form-title').textContent='Edit content';title.value=row[f.title]||'';desc.value=row[f.desc]||'';category.value=row[f.category]||'';date.value=row[f.date]||'';locationField.value=row[f.location]||'';published.checked=!!row.is_published;image.value='';say('Editing selected item.');}
-function reset(){editing=null;form.reset();$('#form-title').textContent='Add content';say('');}
-select.addEventListener('change',()=>{reset();refresh();});
+function reset(){editing=null;form.reset();$('#form-title').textContent='Add content';say('');updateFields();}
+select.addEventListener('change',()=>{reset();updateFields();refresh();});
 $('#reset').addEventListener('click',reset);
 form.addEventListener('submit',async e=>{
  e.preventDefault();const f=fields(),t=select.value;$('#save').disabled=true;say('Saving…');
