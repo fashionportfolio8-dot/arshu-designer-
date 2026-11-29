@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARSHU DESIGNER — Our Story</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#A38D76',
+        'champagne': '#EFE0D3',
+        'obsidian': '#1D1B19',
+        'light-primary': '#6C5944',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#86715B',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#675D53',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE0D3',
+        'light-on-secondary-container': '#6D6358',
+        'light-tertiary': '#545C6B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6C7584',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1D1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#DFD9D5',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F2EF',
+        'light-surface-container': '#F3EDE9',
+        'light-surface-container-high': '#EDE7E4',
+        'light-surface-container-highest': '#E8E1DE',
+        'light-on-surface': '#1D1B19',
+        'light-surface-variant': '#EDE0D5',
+        'light-on-surface-variant': '#4D453D',
+        'light-outline': '#7F756C',
+        'light-outline-variant': '#D1C4BA',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F6EFEC',
+        'light-inverse-primary': '#DBC2A9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#DBC2A9',
+        'dark-on-primary': '#3D2D1C',
+        'dark-primary-container': '#A38D76',
+        'dark-on-primary-container': '#170B01',
+        'dark-secondary': '#D2C4B8',
+        'dark-on-secondary': '#372F26',
+        'dark-secondary-container': '#51473E',
+        'dark-on-secondary-container': '#C4B6AA',
+        'dark-tertiary': '#BEC7D8',
+        'dark-on-tertiary': '#28313E',
+        'dark-tertiary-container': '#8891A1',
+        'dark-on-tertiary-container': '#050E19',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#151311',
+        'dark-on-background': '#E8E1DE',
+        'dark-surface': '#151311',
+        'dark-surface-dim': '#151311',
+        'dark-surface-bright': '#3B3936',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#211F1D',
+        'dark-surface-container-high': '#2C2928',
+        'dark-surface-container-highest': '#373432',
+        'dark-on-surface': '#E8E1DE',
+        'dark-surface-variant': '#4D453D',
+        'dark-on-surface-variant': '#D1C4BA',
+        'dark-outline': '#9A8F85',
+        'dark-outline-variant': '#4D453D',
+        'dark-inverse-surface': '#E8E1DE',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#6E5B46',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '700' }],
+        'label-md': ['11px', { lineHeight: '14px', letterSpacing: '2.2px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '380ms',
+        'surface-exit': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Lato:wght@300;400;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-surface">
+  <div class="relative min-h-[1024px] w-full overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Soft Alabaster Backdrop -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBVOGPv6QLuxk2XEz2_OxQN-PH1m3W9leWH-j6MlygEVvRGe5NcnoubIPLpqxyEnwPC9NQyYtwkClQm67gtqdC25AB5ET97MUSePV4ShYWEFvckJwextxh5-9rqUO0a-NVRNgdHO9vvPGz0nl_uHkBWT3QTPl7fGVoQ5V1tFBQ9dfCKWKTnnaXFBkMKjHQvnTmdOLLSUjTzGjw15PPtTIq5Pu1Zll3Lf5cw55PhXCxv_lKLKW6L7r2uMK7uw" alt="Alabaster orchids backdrop" class="w-full h-full object-cover object-center opacity-35">
+      <div class="absolute inset-0 bg-light-surface/70"></div>
+    </div>
+
+    <!-- Top Navigation Shell -->
+    <header class="relative z-20 w-full max-w-7xl mx-auto px-gutter-lg md:px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between">
+      <button id="menu-toggle-btn" type="button" aria-label="Open portfolio navigation menu" class="inline-flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Menu</span>
+      </button>
+
+      <a href="../index.html" class="flex flex-col items-center text-center group">
+        <span data-design-text-token="headline-md" class="font-display text-headline-sm md:text-headline-md text-light-on-surface uppercase tracking-widest">Arshu Designer</span>
+        <span class="flex items-center gap-gutter-sm mt-gutter-xs">
+          <span class="hidden sm:inline-block w-8 h-px bg-light-outline/50"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Fashion · Art · Creativity</span>
+          <span class="hidden sm:inline-block w-8 h-px bg-light-outline/50"></span>
+        </span>
+      </a>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../about.html" class="font-label text-label-md text-light-on-surface hover:text-light-primary uppercase transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">About</span>
+        </a>
+        <button type="button" aria-label="Designer profile" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-on-surface/50 bg-light-surface/50 backdrop-blur-sm text-light-on-surface hover:bg-light-on-surface hover:text-light-surface transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">person</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Story Content -->
+    <main class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-md flex-1 flex flex-col justify-center gap-gutter-lg">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+        <!-- Left Story Title & Smaller Couture Frame -->
+        <section class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface uppercase tracking-wider">
+              Our Story
+            </h1>
+            <p data-design-text-token="headline-sm" class="font-headline text-headline-sm italic text-light-on-surface-variant">
+              A Journey of Creativity
+            </p>
+          </div>
+
+          <figure class="rounded-xl bg-light-surface/75 backdrop-blur-md border border-light-surface-container-lowest/80 p-gutter-sm shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCx0GUcY4J1117SR-ZQzuHywqzmiqpuv3cGPeHSxPHTGcti_eErjASvOmpKNuOHVHhhhTetHa2TTdKqwsEB1XqytZzN8TJa9c4efIkjSeIqc5ijX0reofm9SlYoNcrLwnxqiIO1OlODyA3uRyuuEdfrSVsppF5qCrLLRJjJBGdUxnt5CgztIPjse123rOhQFy9f9D1daP6azJc__nfZvdGcOpWaDc-A_eA6-8KKIDERkZ3vTCrvxVX7kCKTmCM" alt="Atelier gown fitting" class="w-full h-56 object-cover rounded-lg">
+          </figure>
+        </section>
+
+        <!-- Right Main Film Frame with Play Button -->
+        <section class="lg:col-span-7">
+          <div class="relative rounded-xl overflow-hidden border border-light-surface-container-lowest/80 shadow-md aspect-video bg-obsidian">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBB70pJgg92MBFbtd4nDFU0QjteUwfxrdY0xGJGDt-M9u-N_LAel-nATczMNSdWNL06LpMY4EUtwyo3YC-2bRlNe2ZNtDPYBOlPH1SAvD1f9cYD9_a_7ip22jvACq1Sz7YX-4M8AhewarrdNBKWOHXfjxVYpuygMtQ8QKq5XXkXgLGTXWfcsAfHg3CEvwWjXNOdE0hRoxoNM-UMVTQv4e1-I3NugqxZDepSFQg_Szj-JWJlNEfA_UVT9UMmB8E" alt="Into the Wild brand film still featuring black panther" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-obsidian/25 flex items-center justify-center">
+              <button type="button" aria-label="Play brand story film" class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-light-surface/85 backdrop-blur-sm text-light-on-surface hover:bg-light-surface transition-transform duration-state-change hover:scale-105">
+                <span class="material-symbols-outlined text-headline-lg" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Bottom 4-Frame Behind-the-Scenes Strip -->
+      <section class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+        <figure class="rounded-lg overflow-hidden border border-light-surface-container-lowest/80 bg-light-surface/75 p-gutter-xs shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiV3qX64vfQ90HFHq0Qet_stYLYaNXVwMYEbISSiXauyINu42mwa5_sQEsJyNx99iszFkbRzWr2slC_TWcnL3TebIoQG307xsFx98FXKYtJhW749POGFKMdYUL1FhMVKpAt8TSjkTDe22BPMso076CJVqZ-IPi8qlosaNGywx1Cn1MByA9ZJUSwTOPu51bS5SXij0lADwsU9zkTxjmTV4Srh92OVGTFjjLlBRFavR8nwtg7mJMjwQfL5DxwA" alt="Atelier fabric selection" class="w-full h-28 object-cover rounded-md">
+        </figure>
+        <figure class="rounded-lg overflow-hidden border border-light-surface-container-lowest/80 bg-light-surface/75 p-gutter-xs shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCO_b9W8310Fzv79Bwo9_jo-cckpR1hGdNHWF9-azr3ixBCyeSeF0uS5Ce_V_IGsHE2W08muVIZ3B6DTiWFa7HhBNjm4lEQteJh22yAbMCItuZNn-tO5QUuVvCnB1Z4ArQAIlwJj9Z3Te3vqR_AXSher2bgbz7YV7W2hTqD6VphynMbPkGhF4kBMqvtz1jtgu2JqsODjs5rPVW4Wz_xVWzvgtBembMB6lCOBaa_AQQsJQZIZ5hup_wj8yebUd7" alt="Pattern drafting" class="w-full h-28 object-cover rounded-md">
+        </figure>
+        <figure class="rounded-lg overflow-hidden border border-light-surface-container-lowest/80 bg-light-surface/75 p-gutter-xs shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWIYObeOD9n_XY3e18pXdfw2bOyG9wzjFQwGfqDsWAOpEZs7SBYKhwnvaeAhdeRpX5k6ykyn5F913WsIBztx6nxyHvsMQsq-uYUC-D1ZWt3QNFbP1iRn3qXwnkhAejwsoObzebM7J-iE9i5x6VbQap-e3JHhtV6NQjMTCyladHAQmx1tTFKPBbs3QbAW-smDk3i0pZmueJxmd97UnY-q77B4LfGbW4XKnXBS-fJ128jKyjaTbybC-mwa7Q" alt="Silk pleating detail" class="w-full h-28 object-cover rounded-md">
+        </figure>
+        <figure class="rounded-lg overflow-hidden border border-light-surface-container-lowest/80 bg-light-surface/75 p-gutter-xs shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2ApVZuOWCtsdOz-3OSC1kn0nSfyodY3LAa5DJdGJiAPoYJND-V6ObVsuwMsM277fWQaL36tqerLAnyrDSnCMkbpV0Jhx-vaGraKin5LzeVxl9PRD8-lDLM42endBWxINfsc0YW_naQFAtoRZqkr3jpCJ_dAhcBja0XbOdQAdwxwcDELtJsqikfxkQLWPsZ9_P93_l_kXc1xSgBYiu6lNhyZHA1RGKJNJ697wIaGvQasVLxAPTgn-f9LtfMw" alt="Runway presentation" class="w-full h-28 object-cover rounded-md">
+        </figure>
+      </section>
+    </main>
+
+    <!-- Bottom Footer -->
+    <footer class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex items-center justify-between border-t border-light-outline-variant/40">
+      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">09 — Our Story</span>
+      <a href="../contact.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Next: Reach / Contact</span>
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+  </div>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div id="nav-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Portfolio pages">
+    <div id="nav-backdrop" class="absolute inset-0 bg-obsidian/40 backdrop-blur-sm"></div>
+    <nav class="relative z-10 w-80 max-w-full min-h-[1024px] bg-light-surface/95 backdrop-blur-md border-r border-light-outline-variant p-gutter-xl flex flex-col justify-between overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="flex items-center justify-between pb-gutter-lg border-b border-light-outline-variant">
+          <span data-design-text-token="headline-sm" class="font-display text-headline-sm uppercase tracking-wider">Arshu Designer</span>
+          <button id="menu-close-btn" type="button" aria-label="Close menu" class="p-gutter-xs text-light-on-surface hover:text-light-primary"><span class="material-symbols-outlined">close</span></button>
+        </div>
+        <ul class="mt-gutter-lg flex flex-col gap-gutter-xs">
+          <li><a href="../index.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">01 — Home (Into the Wild)</a></li>
+          <li><a href="../selected-projects.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">01b — Selected Projects</a></li>
+          <li><a href="../about.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">02 — About Me</a></li>
+          <li><a href="../inspiration.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">03 — Inspiration</a></li>
+          <li><a href="../mood-board.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">04 — Mood Board</a></li>
+          <li><a href="../colour-board.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">05 — Colour Board</a></li>
+          <li><a href="../illustration.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">06 — Illustration</a></li>
+          <li><a href="../final-output.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">07 — Final Output</a></li>
+          <li><a href="../projects.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">08 — Projects</a></li>
+          <li><a href="../our-story.html" class="block py-gutter-xs font-headline text-title-lg text-light-primary">09 — Our Story</a></li>
+          <li><a href="../contact.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">10 — Reach / Contact</a></li>
+          <li><a href="../achievements.html" class="block py-gutter-xs font-headline text-title-lg text-light-on-surface hover:text-light-primary">11 — Achievements</a></li>
+        </ul>
+      </div>
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-gutter-md">Fashion · Art · Creativity</p>
+    </nav>
+  </div>
+  <script>(function(){var m=document.getElementById('menu-toggle-btn'),c=document.getElementById('menu-close-btn'),d=document.getElementById('nav-drawer'),b=document.getElementById('nav-backdrop');if(m)m.addEventListener('click',function(){d.classList.remove('hidden');});if(c)c.addEventListener('click',function(){d.classList.add('hidden');});if(b)b.addEventListener('click',function(){d.classList.add('hidden');});})();</script>
+
+
+</body></html>
